@@ -1,0 +1,47 @@
+INVITACIÓN DIGITAL - VERSIÓN INTEGRADA
+
+ESTRUCTURA
+- index.html: portada, contenido, cuenta regresiva, botón de WhatsApp y reproductor.
+- estilos.css: diseño adaptable, fotografía y animaciones visuales.
+- datos.js: nombre, fecha, horario, lugar, mensajes, cronograma y número de WhatsApp.
+- animaciones.js: apertura cinematográfica, partículas, estrellas y apariciones progresivas.
+- app.js: inserción de datos, cuenta regresiva, mapa y enlace de WhatsApp.
+- musica.js: reproducción y pausa de mountain.mp3.
+- mountain.mp3: música de fondo elegida.
+- foto-graduado.webp: fotografía original con extensión de archivo correcta.
+- foto-graduado.jpg: archivo original conservado; su contenido real es WebP.
+
+ANTES DE PUBLICAR: COMPLETAR EL WHATSAPP
+1. Abre datos.js con un editor de texto.
+2. Busca whatsappNumber: "".
+3. Escribe el número con código internacional, solo dígitos y sin +, espacios ni guiones.
+   Ejemplo de formato para Bolivia: 591XXXXXXXX (sustituye las X por el número real).
+4. Guarda el archivo. El bloque de confirmación y el botón de WhatsApp aparecerán automáticamente.
+5. Si no se configura un número válido, el bloque de WhatsApp permanece oculto; no se muestra ningún número inventado.
+
+FECHA Y CUENTA REGRESIVA
+- Fecha: 19 de diciembre de 2026.
+- Inicio: 12:00, hora de Bolivia (UTC-4).
+- Fin de celebración: 16:00.
+- La cuenta regresiva se calcula contra 2026-12-19T12:00:00-04:00.
+
+MÚSICA
+- El audio mountain.mp3 se intenta iniciar al pulsar «Abrir mi invitación».
+- Hay un único botón para activar o silenciar la música.
+- El volumen inicial es 35 % y el audio se reproduce en bucle.
+- Si el navegador bloquea la reproducción, el invitado puede pulsar el botón.
+
+IMAGEN
+La fotografía se muestra completa, sin recorte de rostro, usando object-fit: contain y un marco cuadrado adaptable. Se conserva el archivo original.
+
+PRUEBA LOCAL
+Abre index.html en Chrome, Edge o Firefox. Comprueba la portada, la apertura, la fotografía, el contador y el botón de música. Para probar WhatsApp, completa primero whatsappNumber.
+
+PUBLICACIÓN
+Sube todos los archivos de esta carpeta juntos a tu alojamiento web. No cambies las rutas relativas de los archivos. El enlace de WhatsApp se abrirá en una pestaña nueva.
+
+CONTENIDO CONSERVADO
+Se mantienen el nombre del graduado, la fecha, el horario 12:00–16:00, el lugar, la dirección, los dos mensajes y las siete actividades originales del cronograma.
+
+NOTA DE RESPALDO
+Los ZIP originales de ambos proyectos se conservan por separado y no fueron modificados.

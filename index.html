@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101114" />
+    <meta name="description" content="Una invitación especial para celebrar un logro inolvidable." />
+    <title>Celebramos tu logro | Invitación</title>
+    <link rel="preload" as="image" href="foto-graduado.webp" />
+    <link rel="stylesheet" href="estilos.css" />
+    <script src="datos.js" defer></script>
+    <script src="animaciones.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="musica.js" defer></script>
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="stars"></div>
+      <div class="glow glow-one"></div>
+      <div class="glow glow-two"></div>
+      <div class="gold-particles" id="goldParticles"></div>
+    </div>
+
+    <section class="cover" id="cover" aria-labelledby="coverTitle">
+      <div class="cover-frame">
+        <div class="cover-seal" aria-hidden="true"><span>✦</span><b>🎓</b><span>✦</span></div>
+        <p class="eyebrow">19 · DICIEMBRE · 2026</p>
+        <p class="cover-kicker">Una meta cumplida · Un sueño hecho realidad</p>
+        <h1 class="cover-title" id="coverTitle">Una tarde<br /><em>para celebrar</em></h1>
+        <div class="goldline" aria-hidden="true"></div>
+        <p class="cover-name" id="coverName">Una celebración especial</p>
+        <p class="cover-time">Celebración de egreso · 12:00 a 16:00</p>
+        <p class="cover-quote">«Los grandes logros se disfrutan mejor en buena compañía».</p>
+        <button class="btn btn-open" id="openInvitation" type="button">
+          <span aria-hidden="true">✉</span> Abrir mi invitación
+        </button>
+        <p class="cover-note">Una invitación personal para celebrar juntos</p>
+      </div>
+    </section>
+
+    <div class="site-shell" id="invitationContent" hidden>
+      <header class="hero">
+        <div class="wrap hero-inner">
+          <div class="eyebrow reveal">Una meta cumplida · Un sueño hecho realidad</div>
+          <div class="cap reveal" aria-hidden="true">✦ 🎓 ✦</div>
+          <img
+            class="portrait photo-reveal"
+            src="foto-graduado.webp"
+            alt="Fotografía de nuestro graduado"
+            width="1532"
+            height="1535"
+            fetchpriority="high"
+          />
+          <div class="eyebrow reveal">Celebramos el egreso de</div>
+          <p class="name name-glow reveal" id="nombre"></p>
+          <h1 class="reveal">¡LO LOGRASTE!</h1>
+          <p class="subtitle reveal">
+            Carrera de Sistemas Informáticos · Instituto Técnico CEC S.R.L.
+          </p>
+          <p class="lead1 reveal">
+            Queremos compartir contigo una tarde especial llena de alegría y buenos momentos.
+          </p>
+        </div>
+      </header>
+
+      <main>
+        <section class="section reveal-section">
+          <div class="wrap card center">
+            <h2 class="uno">¡Un logro que merece celebrarse!</h2>
+            <p class="lead" id="mensaje"></p>
+            <p class="p1">Tu presencia será nuestro mejor regalo. 🥂</p>
+          </div>
+        </section>
+
+        <section class="section reveal-section" id="detalles">
+          <div class="wrap">
+            <h2>¡Reserva esta fecha!</h2>
+            <div class="card">
+              <div class="details">
+                <div class="detail"><b>FECHA</b><span id="fecha"></span></div>
+                <div class="detail"><b>HORARIO</b><span id="horario"></span></div>
+                <div class="detail"><b>LUGAR</b><span id="lugar"></span></div>
+              </div>
+              <p class="center address" id="direccion"></p>
+              <div class="center">
+                <a class="btn" id="mapa" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal-section" id="whatsappSection" hidden>
+          <div class="wrap card center">
+            <h2>Confirma tu asistencia</h2>
+            <p>Nos encantará compartir esta tarde contigo. Puedes confirmar directamente por WhatsApp.</p>
+            <a class="btn whatsapp-btn" id="whatsappLink" target="_blank" rel="noopener noreferrer">✆ Confirmar por WhatsApp</a>
+          </div>
+        </section>
+
+        <section class="section reveal-section" aria-labelledby="countdownTitle">
+          <div class="wrap card center">
+            <h2 id="countdownTitle">La cuenta regresiva ha comenzado</h2>
+            <p class="small">Falta cada vez menos para compartir esta alegría.</p>
+            <div class="countdown" id="countdown" aria-live="off">
+              <div class="count-unit"><strong>--</strong><span>DÍAS</span></div>
+              <div class="count-unit"><strong>--</strong><span>HORAS</span></div>
+              <div class="count-unit"><strong>--</strong><span>MIN</span></div>
+              <div class="count-unit"><strong>--</strong><span>SEG</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal-section">
+          <div class="wrap">
+            <h2 class="t2">Programa de nuestra tarde</h2>
+            <div class="timeline" id="cronograma"></div>
+          </div>
+        </section>
+
+        <section class="section reveal-section">
+          <div class="wrap card center">
+            <h2>Para ti, mi esposo ❤️</h2>
+            <p class="quote" id="mensajeEsposa"></p>
+          </div>
+        </section>
+
+        <section class="section reveal-section">
+          <div class="wrap card center">
+            <h2>¡Nos encantará contar contigo!</h2>
+            <p>Confirma tu asistencia con la persona que te compartió esta invitación.</p>
+            <p class="small">Cuatro horitas para celebrar al máximo · 12:00 a 16:00</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer reveal-section">
+        <div class="wrap">
+          <div class="footer-star" aria-hidden="true">✦</div>
+          Gracias por acompañarnos en este momento tan especial.<br />
+          <span class="small">Celebración de egreso · Sistemas Informáticos</span>
+        </div>
+      </footer>
+    </div>
+
+    <audio id="backgroundMusic" src="mountain.mp3" preload="metadata" loop></audio>
+    <button class="music-toggle" id="musicToggle" type="button" hidden aria-pressed="false">
+      ♫ Activar música
+    </button>
+  </body>
+</html>
